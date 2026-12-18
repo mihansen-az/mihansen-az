@@ -34,6 +34,7 @@ Most of my professional work lives in private enterprise repositories. The proje
 ### .NET
 
 - **[dotnet-test-data-factory](https://github.com/mihansen-az/dotnet-test-data-factory)**: a Bogus-based test-data factory for .NET 10, an alternative to AutoFixture with xUnit attributes. It fills records, classes, collections and interfaces, honors DataAnnotations, and seeds every value so failing tests can be replayed. 100% line and branch coverage. *(2026)*
+- **[dotnet-structured-logging](https://github.com/mihansen-az/dotnet-structured-logging)**: structured logging for .NET 10 that redacts PHI, PII and secrets. Members marked `[Phi]`, `[Pii]` or `[Secret]` are masked, partly shown or hashed before any logging provider sees them, in message values and scopes alike. Includes a color-coded console formatter. 100% line and branch coverage. *(2026)*
 - **[dotnet-solution-template-2018](https://github.com/mihansen-az/dotnet-solution-template-2018)**: a Visual Studio extension whose custom wizards generate a complete, layered .NET Core solution, with data, business, Web API, web app and database projects. It uses T4 code generation. *(2018)*
 - **[dotnet-utility-library-2018](https://github.com/mihansen-az/dotnet-utility-library-2018)**: the companion libraries, covering HMAC request signing for Web APIs, Dapper and RestSharp helpers, AutoMapper conventions, and RSS/Atom feed parsing. *(2018)*
 
